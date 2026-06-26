@@ -212,6 +212,24 @@ See the <a target="_blank" href="https://vercel.com/docs/v2/platform/deployments
     </p>
   </details>
   
+## Styleguide for adding new components
+
+When adding new components, please follow these guidelines:
+
+-   **Component Structure**: Each component should reside in its own directory within `src/components`. The directory name should be the component's name (e.g., `src/components/MyComponent`).
+-   **File Naming**:
+    -   The main component file should be named `MyComponent.jsx` (or `.js` if not using JSX).
+    -   Associated styles should be in `MyComponent.scss`.
+-   **Styling**:
+    -   Use SCSS for styling.
+    -   Scope custom styles to their component by prepending the classname with the component name (e.g., `.MyComponent__container`).
+    -   Prefer using Bulma SASS variables where possible for global styles.
+-   **Props**: Clearly define and document props using JSDoc comments or TypeScript interfaces.
+-   **State Management**: Use React's built-in state management (useState, useReducer) or a context API for component-local state.
+-   **Reusability**: Design components to be as reusable as possible. If a style or structure needs to be used in multiple places, consider creating a new, smaller component to encapsulate it.
+-   **Accessibility**: Ensure components are accessible by following WAI-ARIA guidelines.
+-   **Testing**: Include unit tests for new components using a testing library like React Testing Library and Jest.
+
 ## Wireframes
 https://whimsical.com/XpTV7oZ7vXzXPuLj6q8mFc
 
@@ -220,26 +238,7 @@ https://whimsical.com/XpTV7oZ7vXzXPuLj6q8mFc
 Thanks goes to these wonderful people ([emoji key](https://allcontributors.org/docs/en/emoji-key)):
 
 <!-- ALL-CONTRIBUTORS-LIST:START - Do not remove or modify this section -->
-<!-- prettier-ignore-start -->
-<!-- markdownlint-disable -->
-<table>
-  <tr>
-    <td align="center"><a href="https://sreetamdas.com"><img src="https://avatars3.githubusercontent.com/u/11270438?v=4" width="100px;" alt=""/><br /><sub><b>Sreetam Das</b></sub></a><br /><a href="#content-sreetamdas" title="Content">🖋</a> <a href="https://github.com/Utkarshbhimte/devcom/commits?author=sreetamdas" title="Code">💻</a> <a href="#ideas-sreetamdas" title="Ideas, Planning, & Feedback">🤔</a></td>
-    <td align="center"><a href="https://github.com/Utkarshbhimte"><img src="https://avatars1.githubusercontent.com/u/13379773?v=4" width="100px;" alt=""/><br /><sub><b>Utkarsh Bhimte</b></sub></a><br /><a href="https://github.com/Utkarshbhimte/devcom/commits?author=Utkarshbhimte" title="Code">💻</a> <a href="#ideas-Utkarshbhimte" title="Ideas, Planning, & Feedback">🤔</a></td>
-    <td align="center"><a href="http://tapanawasthi.dev"><img src="https://avatars1.githubusercontent.com/u/40211415?v=4" width="100px;" alt=""/><br /><sub><b>tap0212</b></sub></a><br /><a href="https://github.com/Utkarshbhimte/devcom/commits?author=tap0212" title="Code">💻</a></td>
-    <td align="center"><a href="https://viralsangani.me/"><img src="https://avatars2.githubusercontent.com/u/36530381?v=4" width="100px;" alt=""/><br /><sub><b>Viral Sangani</b></sub></a><br /><a href="https://github.com/Utkarshbhimte/devcom/commits?author=viral-sangani" title="Code">💻</a></td>
-    <td align="center"><a href="https://www.linkedin.com/in/jaynilgaglani/"><img src="https://avatars2.githubusercontent.com/u/48921037?v=4" width="100px;" alt=""/><br /><sub><b>Jaynil Gaglani</b></sub></a><br /><a href="https://github.com/Utkarshbhimte/devcom/commits?author=Jaynil1611" title="Code">💻</a></td>
-    <td align="center"><a href="https://github.com/Harshi7016"><img src="https://avatars0.githubusercontent.com/u/44545218?v=4" width="100px;" alt=""/><br /><sub><b>Harshith Venkatesh</b></sub></a><br /><a href="https://github.com/Utkarshbhimte/devcom/commits?author=Harshi7016" title="Code">💻</a> <a href="#ideas-Harshi7016" title="Ideas, Planning, & Feedback">🤔</a></td>
-    <td align="center"><a href="https://github.com/vineeth-cnbr"><img src="https://avatars0.githubusercontent.com/u/24208203?v=4" width="100px;" alt=""/><br /><sub><b>Vineeth Chandran</b></sub></a><br /><a href="#projectManagement-vineeth-cnbr" title="Project Management">📆</a> <a href="https://github.com/Utkarshbhimte/devcom/commits?author=vineeth-cnbr" title="Code">💻</a></td>
-  </tr>
-  <tr>
-    <td align="center"><a href="https://github.com/deepansh946"><img src="https://avatars3.githubusercontent.com/u/20930667?v=4" width="100px;" alt=""/><br /><sub><b>Deepansh Bhargava</b></sub></a><br /><a href="https://github.com/Utkarshbhimte/devcom/commits?author=deepansh946" title="Code">💻</a></td>
-    <td align="center"><a href="https://mritunjaysaha.netlify.app"><img src="https://avatars2.githubusercontent.com/u/59063979?v=4" width="100px;" alt=""/><br /><sub><b>Mritunjay Saha</b></sub></a><br /><a href="https://github.com/Utkarshbhimte/devcom/commits?author=mritunjaysaha" title="Code">💻</a></td>
-  </tr>
-</table>
-
-<!-- markdownlint-enable -->
-<!-- prettier-ignore-end -->
+[![All Contributors](https://img.shields.io/badge/all_contributors-9-orange.svg?style=flat-square)](#contributors-)
 <!-- ALL-CONTRIBUTORS-LIST:END -->
 
 This project follows the [all-contributors](https://github.com/all-contributors/all-contributors) specification. Contributions of any kind welcome!
