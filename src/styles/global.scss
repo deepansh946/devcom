@@ -43,6 +43,7 @@ $section-padding-large: 9rem 1.5rem;
 @import url("https://use.fontawesome.com/releases/v5.10.1/css/all.css");
 
 body {
+  font-size: 20px; // Added font size
   // Fix Bulma bug where columns cause
   // horizontal scroll on mobile.
   // https://github.com/jgthms/bulma/issues/449
@@ -61,7 +62,7 @@ body {
   }
   // Prevent child elements from shrinking when content
   // is taller than the screen (quirk of having flex parent)
-  > * {
-    flex-shrink: 0;
-  }
-}
+  > * {\
+    flex-shrink: 0;\
+  }\
+}\
