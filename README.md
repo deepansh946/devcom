@@ -34,7 +34,7 @@ Create a file `.env`, copy the contents from `.env.example`.
 ```
 cp .env.example .env
 ```
-Create a firebase project, check [this](https://www.notion.so/Divjoy-Firebase-Guide-3c64683bcf7b4b0693b80e06d67c9ee0) for more info. 
+Create a firebase project, check [this](https://www.notion.so/Divjoy-Firebase-Guide-3c64683bcf7b4b0693b80e06d67c9ee0) for more info.
 You would have to enable firestore, firebase google auth and create a service account and copy the values to the `.env` file.
 
 Run the development server
@@ -171,6 +171,47 @@ function ItemsPage(){
 </details>
 
   <details>
+    <summary><b>Modals</b></summary>
+    <p>
+      Modals are implemented using a combination of a state variable to control visibility and conditional rendering. Here's a basic example:
+    </p>
+    <p>
+      First, define a state variable in your component to manage the modal's open/closed state:
+    </p>
+```jsx
+import React, { useState } from 'react';
+
+function MyComponent() {
+  const [isModalOpen, setIsModalOpen] = useState(false);
+
+  const openModal = () => setIsModalOpen(true);
+  const closeModal = () => setIsModalOpen(false);
+
+  return (
+    <div>
+      <button onClick={openModal}>Open Modal</button>
+
+      {isModalOpen && (
+        <div className="modal is-active">
+          <div className="modal-background" onClick={closeModal}></div>
+          <div className="modal-content">
+            {/* Your modal content goes here */}
+            <h1>Hello from the Modal!</h1>
+            <button onClick={closeModal}>Close</button>
+          </div>
+          <button className="modal-close is-large" aria-label="close" onClick={closeModal}></button>
+        </div>
+      )}
+    </div>
+  );
+}
+```
+    <p>
+      In this example, the modal is conditionally rendered based on the <code>isModalOpen</code> state. The <code>is-active</code> class from Bulma is used to display the modal. Clicking the background or the close button will set <code>isModalOpen</code> to <code>false</code>, hiding the modal.
+    </p>
+  </details>
+
+  <details>
     <summary><b>Deployment</b></summary>
     <p>
     Install the Vercel CLI
@@ -211,7 +252,7 @@ See the <a target="_blank" href="https://vercel.com/docs/v2/platform/deployments
       This project was initially created using <a href="https://divjoy.com?ref=readme_other">Divjoy</a>, a React codebase generator. Feel free to ask questions in the <a href="https://spectrum.chat/divjoy">Divjoy forum</a> and we'll do our best to help you out.
     </p>
   </details>
-  
+
 ## Wireframes
 https://whimsical.com/XpTV7oZ7vXzXPuLj6q8mFc
 
