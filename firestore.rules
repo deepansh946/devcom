@@ -52,6 +52,11 @@ service cloud.firestore {
       allow update: if isOwner() && willBeOwner();
       allow create: if request.auth.uid != null;
     }
+
+    // Deny all rule for any unhandled paths
+    match /{document=**} {
+      allow read, write: if false;
+    }
   }
 }
 
