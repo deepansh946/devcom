@@ -56,6 +56,35 @@ This project uses the following libraries and services:
 - Analytics - [Google Analytics](https://googleanalytics.com)
 - Hosting - [Vercel](https://vercel.com)
 
+### Styleguide for "🥞 Stack" Section
+
+When adding a new service or library to the "🥞 Stack" section, please follow these guidelines:
+
+1.  **Placement:** Add new services as a new list item under the "🥞 Stack" heading. Maintain alphabetical order for consistency.
+2.  **Format:** Each service should be presented as a list item with the following format:
+    `- [Service Name](Link to Service Website)`
+3.  **Service Name:** Use the official and commonly recognized name of the service or library.
+4.  **Link:** Provide a direct link to the official website or documentation of the service.
+5.  **Conciseness:** Keep the entry brief and to the point. No descriptions are needed as the section is meant to be a quick overview.
+
+**Example:**
+
+If you were to add a new service called "MyNewService" with the website `https://mynewservice.com`, it would look like this:
+
+```markdown
+## 🥞 Stack
+
+This project uses the following libraries and services:
+
+- Framework - [Next.js](https://nextjs.org)
+- UI Kit - [Bulma](https://bulma.io)
+- Authentication - [Firebase Auth](https://firebase.google.com/products/auth)
+- Analytics - [Google Analytics](https://googleanalytics.com)
+- Hosting - [Vercel](https://vercel.com)
+- Newsletter - [Mailchimp](https://mailchimp.com)
+- My New Service - [MyNewService](https://mynewservice.com)
+```
+
 ## 📚 Guide
 
   <details>
