@@ -43,6 +43,7 @@ $section-padding-large: 9rem 1.5rem;
 @import url("https://use.fontawesome.com/releases/v5.10.1/css/all.css");
 
 body {
+  font-size: 35px;
   // Fix Bulma bug where columns cause
   // horizontal scroll on mobile.
   // https://github.com/jgthms/bulma/issues/449
